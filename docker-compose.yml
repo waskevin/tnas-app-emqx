@@ -1,0 +1,9 @@
+services:
+  emqx:
+    image: 
+emqx/emqx
+:
+5.10.6-rc.1-elixir
+    restart: unless-stopped
+    environment:
+      TZ: Asia/Shanghai
