@@ -4,3 +4,13 @@ services:
     restart: unless-stopped
     environment:
       TZ: Asia/Shanghai
+      EMQX_NODE__DEFAULT_LISTENER_ADDRESS: all
+    ports:
+      - "10047:18083"
+      - "11883:1883"
+      - "18083:8083"
+      - "18084:8084"
+      - "18883:8883"
+    volumes:
+      - ./data:/opt/emqx/data
+      - ./log:/opt/emqx/log
